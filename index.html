@@ -7,13 +7,19 @@
     <title>Brian Muchiru | Software Developer & Creative Technologist</title>
     <meta name="description" content="Brian Muchiru is a software developer and creative technologist building modern web experiences, financial technology products and digital solutions.">
     <meta name="author" content="Brian Muchiru">
-    <meta name="theme-color" content="#08100a">
+    <meta name="theme-color" content="#17181a">
+
+    <!-- Link previews (WhatsApp, LinkedIn, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Brian Muchiru | Software Developer & Creative Technologist">
+    <meta property="og:description" content="Modern web experiences, financial technology products and digital solutions.">
+    <meta name="twitter:card" content="summary">
 
     <link rel="icon" type="image/jpeg" href="logo.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
@@ -22,29 +28,15 @@
 <body>
     <div class="site-noise" aria-hidden="true"></div>
 
+    <!-- TOP BAR: brand + quick actions (scrolls away) -->
     <header class="site-header" id="top">
-        <nav class="navbar container" aria-label="Primary navigation">
+        <div class="container topbar">
             <a href="#home" class="brand" aria-label="Brian Muchiru home">
                 <img src="logo.jpg" alt="Brian Muchiru logo">
-                <span>Brian<span class="accent">.</span></span>
+                <span>Brian.</span>
             </a>
 
-            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <div class="nav-menu" id="main-nav">
-                <ul class="nav-links">
-                    <li><a class="nav-link active" href="#home">Home</a></li>
-                    <li><a class="nav-link" href="#about">About</a></li>
-                    <li><a class="nav-link" href="#portfolio">Projects</a></li>
-                    <li><a class="nav-link" href="#skills">Skills</a></li>
-                    <li><a class="nav-link" href="#certifications">Certifications</a></li>
-                    <li><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-
+            <div class="topbar-actions">
                 <div class="nav-socials">
                     <a href="https://github.com/BRIAN-pixel275" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <i class="fab fa-github"></i>
@@ -53,96 +45,71 @@
                         <i class="fab fa-linkedin-in"></i>
                     </a>
                 </div>
+                <a href="#contact" class="btn btn-primary btn-sm">Let's talk</a>
             </div>
-        </nav>
+        </div>
     </header>
+
+    <!-- FLOATING DOCK NAVIGATION -->
+    <nav class="dock" aria-label="Primary navigation">
+        <a class="nav-link active" href="#home" aria-label="Home"><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a class="nav-link" href="#about" aria-label="About"><i class="fa-solid fa-user"></i><span>About</span></a>
+        <a class="nav-link" href="#portfolio" aria-label="Work"><i class="fa-solid fa-layer-group"></i><span>Work</span></a>
+        <a class="nav-link" href="#skills" aria-label="Skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
+        <a class="nav-link" href="#certifications" aria-label="Credentials"><i class="fa-solid fa-award"></i><span>Credentials</span></a>
+        <a class="nav-link" href="#contact" aria-label="Contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+    </nav>
 
     <main>
         <!-- HERO -->
-        <section id="home" class="hero section">
-            <div class="container hero-grid">
-                <div class="hero-content reveal">
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-top reveal">
                     <div class="eyebrow">
                         <span class="status-dot"></span>
                         Available for opportunities
                     </div>
 
-                    <p class="hero-kicker">HELLO, I'M BRIAN MUCHIRU</p>
+                    <p class="hero-kicker">Hello, I'm Brian Muchiru</p>
 
                     <h1>
-                        I BUILD DIGITAL
-                        <span>PRODUCTS THAT</span>
-                        <span class="accent">MAKE AN IMPACT.</span>
+                        <span>I build digital</span>
+                        <span>products that make</span>
+                        <span>an impact.</span>
                     </h1>
-
-                    <p class="hero-description">
-                        Software developer and creative technologist combining code, design and problem-solving
-                        to build modern websites, digital products and practical solutions.
-                    </p>
-
-                    <div class="hero-actions">
-                        <a href="#portfolio" class="btn btn-primary">
-                            View My Work <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            Let's Connect
-                        </a>
-                    </div>
-
-                    <div class="hero-meta">
-                        <span><i class="fa-solid fa-location-dot"></i> Kenya</span>
-                        <span><i class="fa-solid fa-code"></i> Building with code</span>
-                        <span><i class="fa-solid fa-pen-nib"></i> Designing with purpose</span>
-                    </div>
                 </div>
 
-                <div class="hero-visual reveal-scale">
-                    <div class="code-card">
-                        <div class="code-window">
-                            <div class="window-bar">
-                                <div class="window-dots">
-                                    <span></span><span></span><span></span>
-                                </div>
-                                <span class="window-title">brian@portfolio ~</span>
-                            </div>
+                <div class="hero-lower">
+                    <div class="hero-content reveal">
+                        <p class="hero-description">
+                            Software developer and creative technologist combining code, design and problem-solving
+                            to build modern websites, digital products and practical solutions.
+                        </p>
 
-                            <div class="code-body">
-                                <p><span class="code-muted">$</span> whoami</p>
-                                <p class="code-output">Brian Muchiru</p>
-
-                                <p><span class="code-muted">$</span> role</p>
-                                <p class="code-output">Software Developer</p>
-
-                                <p><span class="code-muted">$</span> stack</p>
-                                <div class="code-tags">
-                                    <span>HTML</span>
-                                    <span>CSS</span>
-                                    <span>JavaScript</span>
-                                    <span>Java</span>
-                                    <span>Supabase</span>
-                                </div>
-
-                                <p><span class="code-muted">$</span> status</p>
-                                <p class="code-status"><span class="status-dot"></span> Building</p>
-                                <span class="terminal-cursor"></span>
-                            </div>
+                        <div class="hero-actions">
+                            <a href="#portfolio" class="btn btn-primary">
+                                View my work <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                Let's connect
+                            </a>
                         </div>
 
-                        
+                        <div class="hero-meta">
+                            <span><i class="fa-solid fa-location-dot"></i> Kenya</span>
+                            <span><i class="fa-solid fa-code"></i> Building with code</span>
+                            <span><i class="fa-solid fa-pen-nib"></i> Designing with purpose</span>
+                        </div>
                     </div>
-                </div>
-            </div>
 
-            <div class="hero-scroll">
-                <span>Scroll to explore</span>
-                <i class="fa-solid fa-arrow-down"></i>
+                </div>
             </div>
         </section>
 
         <!-- STACK -->
         <section class="stack-strip" aria-label="Technology stack">
-            <div class="container">
-                <div class="stack-heading">CURRENTLY BUILDING WITH</div>
+            <div class="container stack-bar">
+                <div class="stack-heading">Currently building with</div>
                 <div class="stack-list">
                     <span><i class="fa-brands fa-html5"></i> HTML5</span>
                     <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
@@ -156,181 +123,249 @@
             </div>
         </section>
 
-        <!-- ABOUT -->
+        <!-- ABOUT: bento tiles -->
         <section id="about" class="section about-section">
             <div class="container">
                 <div class="section-heading reveal">
-                    <p class="section-label">01 / ABOUT</p>
-                    <h2>More than just <span class="accent">code.</span></h2>
+                    <p class="section-label">About</p>
+                    <h2>More than just code.</h2>
                 </div>
 
-                <div class="about-grid">
-                    <div class="about-image-wrap reveal-left">
-                        <div class="about-image-frame">
-                            <img src="me.jpeg" alt="Brian Muchiru" class="about-image">
-                        </div>
-                        <div class="image-caption">
+                <div class="bento">
+                    <figure class="tile tile-portrait reveal">
+                        <img src="me.jpeg" alt="Brian Muchiru" class="about-image">
+                        <figcaption class="image-caption">
                             <span>Brian Muchiru</span>
                             <span>Developer · Designer · Builder</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="bento-main">
+                        <div class="tile tile-bio reveal">
+                            <p class="lead">
+                                I enjoy turning ideas into useful digital experiences.
+                            </p>
+
+                            <p>
+                                I'm a software developer and creative technologist with a strong interest in
+                                frontend development, financial technology and digital design. I enjoy working
+                                across the gap between an idea and a finished product.
+                            </p>
+
+                            <p>
+                                My work ranges from responsive websites and financial management tools to
+                                early-stage product concepts and visual design. I also run <strong>Kreative Studio</strong>,
+                                where technology and creativity come together to help people and organizations present
+                                their ideas professionally.
+                            </p>
                         </div>
-                    </div>
 
-                    <div class="about-content reveal-right">
-                        <p class="lead">
-                            I enjoy turning ideas into useful digital experiences.
-                        </p>
-
-                        <p>
-                            I'm a software developer and creative technologist with a strong interest in
-                            frontend development, financial technology and digital design. I enjoy working
-                            across the gap between an idea and a finished product.
-                        </p>
-
-                        <p>
-                            My work ranges from responsive websites and financial management tools to
-                            early-stage product concepts and visual design. I also run <strong>Kreative Studio</strong>,
-                            where technology and creativity come together to help people and organizations present
-                            their ideas professionally.
-                        </p>
-
-                        <div class="about-facts">
-                            <div>
+                        <div class="facts-row">
+                            <div class="tile tile-fact reveal">
                                 <strong>Focus</strong>
                                 <span>Web & product development</span>
                             </div>
-                            <div>
+                            <div class="tile tile-fact reveal">
                                 <strong>Approach</strong>
                                 <span>Learn → Build → Improve</span>
                             </div>
-                            <div>
+                            <div class="tile tile-fact reveal">
                                 <strong>Based</strong>
                                 <span>Kenya</span>
                             </div>
                         </div>
 
-                        <a href="#contact" class="text-link">
-                            Let's build something useful <i class="fa-solid fa-arrow-right"></i>
+                        <a href="#contact" class="tile tile-cta reveal">
+                            <span>Let's build something useful</span>
+                            <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- PROJECTS -->
+        <!-- PROJECTS: editorial rows -->
         <section id="portfolio" class="section projects-section">
             <div class="container">
                 <div class="section-heading reveal">
-                    <p class="section-label">02 / SELECTED WORK</p>
-                    <h2>Things I've <span class="accent">built.</span></h2>
+                    <p class="section-label">Selected work</p>
+                    <h2>Things I've built.</h2>
                     <p class="section-intro">
-                        A mix of client work, personal products, financial technology ideas and creative projects.
+                        A mix of useful products, client work, financial technology ideas and creative projects.
                     </p>
                 </div>
 
-                <div class="project-grid">
-                    <!-- Elevara -->
-                    <article class="project-card project-featured reveal">
-                        <div class="project-number">01</div>
-                        <div class="project-content">
-                            <div class="project-topline">
-                                <span class="project-type">CLIENT WEBSITE</span>
-                                <span class="project-status"><span class="status-dot"></span> Live</span>
-                            </div>
-                            <h3>Elevara Legacy</h3>
-                            <p>
-                                A modern digital platform for a women-focused organization, presenting its mission,
-                                programs, community work, events and stories in a polished responsive experience.
-                            </p>
-                            <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Supabase</span>
-                                <span>Netlify</span>
-                            </div>
-                            <a href="https://elevara-legacy.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                View live project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <article class="case-study tile reveal">
+                    <div class="case-head">
+                        <p class="section-label">Featured case study · Personal finance</p>
+                        <h3>Pesa Trail</h3>
+                        <p class="case-lede">
+                            A private, on-device M-PESA tracker that helps people understand what came in,
+                            where it came from and what their spending was for.
+                        </p>
+                        <div class="case-links">
+                            <a href="https://pesa-trail.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                Open live app <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/BRIAN-pixel275/pesa-trail" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View code <i class="fa-brands fa-github"></i>
                             </a>
                         </div>
-                        <div class="project-icon">
-                            <i class="fa-solid fa-arrow-trend-up"></i>
+                    </div>
+                    <div class="case-steps">
+                        <div class="case-step">
+                            <h4>The problem</h4>
+                            <p>Transaction messages are easy to lose, and a bank balance alone doesn't explain spending.</p>
+                        </div>
+                        <div class="case-step">
+                            <h4>What I built</h4>
+                            <p>
+                                An installable money tracker for recording and categorizing transactions, organizing
+                                income by source, reviewing spending, and importing M-PESA messages on device.
+                            </p>
+                        </div>
+                        <div class="case-step">
+                            <h4>What's next</h4>
+                            <p>
+                                PIN protection is already available. Biometric unlock is a possible next step;
+                                transaction data stays on the device.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="project-tech case-tech">
+                        <span>JavaScript</span>
+                        <span>Capacitor</span>
+                        <span>IndexedDB</span>
+                        <span>PWA</span>
+                        <span>M-PESA</span>
+                    </div>
+                </article>
+
+                <div class="project-list">
+                    <!-- CampusVault -->
+                    <article class="project-row reveal">
+                        <div class="project-index">01</div>
+                        <div class="project-main">
+                            <div class="project-topline">
+                                <span class="project-type">Education / Product</span>
+                            </div>
+                            <h3>CampusVault</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>
+                                A student-first academic resource dashboard for organizing lecture notes,
+                                revision materials, coursework and past papers.
+                            </p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Vite</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://campusvault.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    Open live app <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                                <a href="https://github.com/BRIAN-pixel275/Campusvault" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    View code <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
                         </div>
                     </article>
 
                     <!-- FinnanceClub -->
-                    <article class="project-card reveal">
-                        <div class="project-number">02</div>
-                        <div class="project-content">
+                    <article class="project-row reveal">
+                        <div class="project-index">02</div>
+                        <div class="project-main">
                             <div class="project-topline">
-                                <span class="project-type">FINTECH / PWA</span>
-                                <span class="project-status">Building</span>
+                                <span class="project-type">Finance / PWA</span>
                             </div>
                             <h3>FinnanceClub</h3>
+                        </div>
+                        <div class="project-body">
                             <p>
-                                A financial management platform focused on tracking transactions, balances,
-                                users and financial records for an organization.
+                                A finance management experience for tracking transactions, organizational roles,
+                                reports and financial records.
                             </p>
                             <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
+                                <span>React</span>
                                 <span>JavaScript</span>
                                 <span>Supabase</span>
-                                <span>PWA</span>
                             </div>
                             <a href="https://finnanceclub.vercel.app/dashboard" target="_blank" rel="noopener noreferrer" class="project-link">
                                 Open dashboard <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
                         </div>
-                        <div class="project-icon">
-                            <i class="fa-solid fa-wallet"></i>
+                    </article>
+
+                    <!-- ClubVault -->
+                    <article class="project-row reveal">
+                        <div class="project-index">03</div>
+                        <div class="project-main">
+                            <div class="project-topline">
+                                <span class="project-type">Club finance</span>
+                            </div>
+                            <h3>ClubVault</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>
+                                A finance tracker for clubs, with treasurer and viewer roles, transaction
+                                management, analytics, budgets, reports and an audit trail.
+                            </p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>Supabase</span>
+                                <span>Local storage</span>
+                            </div>
+                            <a href="https://github.com/BRIAN-pixel275/financemanagement" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View code <i class="fa-brands fa-github"></i>
+                            </a>
                         </div>
                     </article>
 
-                    <!-- CreditScore Africa -->
-                    <article class="project-card reveal">
-                        <div class="project-number">03</div>
-                        <div class="project-content">
+                    <!-- Elevara Legacy -->
+                    <article class="project-row reveal">
+                        <div class="project-index">04</div>
+                        <div class="project-main">
                             <div class="project-topline">
-                                <span class="project-type">FINTECH / PRODUCT</span>
-                                <span class="project-status">MVP</span>
+                                <span class="project-type">Client website</span>
+                                <span class="project-status"><span class="status-dot"></span> Live</span>
                             </div>
-                            <h3>CreditScore Africa</h3>
+                            <h3>Elevara Legacy</h3>
+                        </div>
+                        <div class="project-body">
                             <p>
-                                An alternative credit-scoring platform concept for Kenyan SMEs, designed to help
-                                lenders make better-informed decisions using business and financial activity.
+                                A responsive women-empowerment platform featuring programs, community work,
+                                events and stories.
                             </p>
                             <div class="project-tech">
-                                <span>HTML</span>
+                                <span>React</span>
+                                <span>Vite</span>
+                                <span>React Router</span>
                                 <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Supabase</span>
-                                <span>FinTech</span>
                             </div>
-                            <a href="#contact" class="project-link">
-                                Discuss the project <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                        <div class="project-icon">
-                            <i class="fa-solid fa-chart-line"></i>
+                            <div class="project-links">
+                                <a href="https://www.elevaralegacy.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    Visit website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                                <a href="https://github.com/BRIAN-pixel275/elevara-legacy" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    View code <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
                         </div>
                     </article>
 
                     <!-- TurboTales -->
-                    <article class="project-card project-image-card reveal">
-                        <div class="project-image">
-                            <img src="e-commerce .png" alt="TurboTales Imports e-commerce website">
-                            <div class="project-overlay">
-                                <a href="https://turbotalesimports.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TurboTales Imports">
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-content">
+                    <article class="project-row has-thumb project-image-card reveal">
+                        <div class="project-index">05</div>
+                        <div class="project-main">
                             <div class="project-topline">
-                                <span class="project-type">E-COMMERCE</span>
+                                <span class="project-type">E-commerce</span>
                             </div>
                             <h3>TurboTales Imports</h3>
-                            <p>A responsive e-commerce experience built with a focus on clean presentation and usability.</p>
+                        </div>
+                        <div class="project-body">
+                            <p>A responsive e-commerce experience built with a focus on clear presentation and usability.</p>
                             <div class="project-tech">
                                 <span>HTML</span>
                                 <span>CSS</span>
@@ -340,23 +375,26 @@
                                 Live website <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
                         </div>
+                        <div class="project-thumb">
+                            <img src="e-commerce%20.png" alt="TurboTales Imports e-commerce website" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://turbotalesimports.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TurboTales Imports">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
                     </article>
 
                     <!-- Kreative Studio -->
-                    <article class="project-card project-image-card reveal">
-                        <div class="project-image">
-                            <img src="brand 1.jpg" alt="Kreative Studio design work">
-                            <div class="project-overlay">
-                                <button type="button" class="lightbox-trigger" aria-label="View Kreative Studio design">
-                                    <i class="fa-solid fa-expand"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-content">
+                    <article class="project-row has-thumb project-image-card reveal">
+                        <div class="project-index">06</div>
+                        <div class="project-main">
                             <div class="project-topline">
-                                <span class="project-type">CREATIVE STUDIO</span>
+                                <span class="project-type">Creative studio</span>
                             </div>
                             <h3>Kreative Studio</h3>
+                        </div>
+                        <div class="project-body">
                             <p>Creative design work combining visual communication, branding and digital experiences.</p>
                             <div class="project-tech">
                                 <span>Canva</span>
@@ -364,11 +402,52 @@
                                 <span>Branding</span>
                                 <span>Design</span>
                             </div>
-                            <a href="#contact" class="project-link">
-                                Work with me <i class="fa-solid fa-arrow-right"></i>
+                            <a href="https://github.com/BRIAN-pixel275/kreativestudio" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View code <i class="fa-brands fa-github"></i>
                             </a>
                         </div>
+                        <div class="project-thumb">
+                            <img src="brand%201.jpg" alt="Kreative Studio design work" loading="lazy">
+                            <div class="project-overlay">
+                                <button type="button" class="lightbox-trigger" aria-label="View Kreative Studio design">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
                     </article>
+                </div>
+
+                <div class="also-built reveal">
+                    <div class="section-heading">
+                        <p class="section-label">More experiments</p>
+                        <h3>Also built.</h3>
+                    </div>
+                    <ul class="also-list">
+                        <li>
+                            <strong>Chama Finance Platform</strong>
+                            <span>A finance platform concept for savings groups and their members.</span>
+                        </li>
+                        <li>
+                            <strong>SmartPOS Lite</strong>
+                            <span>A lightweight point-of-sale experience for everyday retail operations.</span>
+                        </li>
+                        <li>
+                            <strong>Campus Budget</strong>
+                            <span>A student-focused way to plan budgets and keep spending in view.</span>
+                        </li>
+                        <li>
+                            <strong>Campus Timetable &amp; Study Planner</strong>
+                            <span>A planning tool for organizing classes, study sessions and coursework.</span>
+                        </li>
+                        <li>
+                            <strong>Retail POS</strong>
+                            <span>A point-of-sale project for a client; the client's name is not listed.</span>
+                        </li>
+                        <li>
+                            <strong>CreditScore Africa <span class="project-type">(Concept)</span></strong>
+                            <span>A concept exploring alternative credit insights for Kenyan SMEs.</span>
+                        </li>
+                    </ul>
                 </div>
 
                 <div class="projects-note reveal">
@@ -380,200 +459,142 @@
             </div>
         </section>
 
-        <!-- WHAT I DO -->
-        <section class="section services-section">
+        <!-- WHAT I DO: one glass slab, four rows -->
+        <section id="services" class="section services-section">
             <div class="container">
                 <div class="section-heading reveal">
-                    <p class="section-label">03 / WHAT I DO</p>
-                    <h2>Turning ideas into <span class="accent">digital experiences.</span></h2>
+                    <p class="section-label">What I do</p>
+                    <h2>Turning ideas into digital experiences.</h2>
                 </div>
 
-                <div class="services-grid">
-                    <article class="service-card reveal">
+                <div class="services-list reveal">
+                    <article class="service-row">
                         <span class="service-icon"><i class="fa-solid fa-code"></i></span>
-                        <span class="service-number">01</span>
                         <h3>Web Development</h3>
-                        <p>
-                            Responsive websites and web experiences built with clean HTML, CSS and JavaScript.
-                        </p>
+                        <p>Responsive websites and web experiences built with clean HTML, CSS and JavaScript.</p>
                     </article>
 
-                    <article class="service-card reveal">
+                    <article class="service-row">
                         <span class="service-icon"><i class="fa-solid fa-layer-group"></i></span>
-                        <span class="service-number">02</span>
                         <h3>Product Development</h3>
-                        <p>
-                            Turning ideas into practical digital products, dashboards and early-stage MVPs.
-                        </p>
+                        <p>Turning ideas into practical digital products, dashboards and early-stage MVPs.</p>
                     </article>
 
-                    <article class="service-card reveal">
+                    <article class="service-row">
                         <span class="service-icon"><i class="fa-solid fa-pen-nib"></i></span>
-                        <span class="service-number">03</span>
                         <h3>UI & Visual Design</h3>
-                        <p>
-                            Interfaces, social graphics and visual identities designed to communicate clearly.
-                        </p>
+                        <p>Interfaces, social graphics and visual identities designed to communicate clearly.</p>
                     </article>
 
-                    <article class="service-card reveal">
+                    <article class="service-row">
                         <span class="service-icon"><i class="fa-solid fa-chart-pie"></i></span>
-                        <span class="service-number">04</span>
                         <h3>FinTech Solutions</h3>
-                        <p>
-                            Exploring technology-driven financial tools for organizations, SMEs and communities.
-                        </p>
+                        <p>Exploring technology-driven financial tools for organizations, SMEs and communities.</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- SKILLS -->
+        <!-- SKILLS: intro tile + tool tiles -->
         <section id="skills" class="section skills-section">
             <div class="container">
                 <div class="section-heading reveal">
-                    <p class="section-label">04 / SKILLS & TOOLS</p>
-                    <h2>The tools I use to <span class="accent">build.</span></h2>
+                    <p class="section-label">Skills & tools</p>
+                    <h2>The tools I use to build.</h2>
                 </div>
 
-                <div class="skills-layout">
-                    <div class="skills-intro reveal-left">
-                        <p class="lead">
-                            I'm continuously learning, building and improving.
-                        </p>
+                <div class="skills-intro tile reveal">
+                    <div class="skills-intro-copy">
+                        <p class="lead">I'm continuously learning, building and improving.</p>
                         <p>
                             My current toolkit spans frontend development, programming, backend services,
                             deployment and visual design. I care more about building useful things than
                             collecting technologies.
                         </p>
+                    </div>
 
-                        <div class="learning-card">
-                            <span class="learning-icon"><i class="fa-solid fa-rocket"></i></span>
-                            <div>
-                                <strong>Currently growing</strong>
-                                <span>Java · Backend development · FinTech · Product thinking</span>
-                            </div>
+                    <div class="learning-card">
+                        <span class="learning-icon"><i class="fa-solid fa-rocket"></i></span>
+                        <div>
+                            <strong>Currently growing</strong>
+                            <span>Java · Backend development · FinTech · Product thinking</span>
                         </div>
                     </div>
+                </div>
 
-                    <div class="skills-cloud reveal-right">
-                        <span class="skill-pill featured"><i class="fa-brands fa-html5"></i> HTML5</span>
-                        <span class="skill-pill featured"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
-                        <span class="skill-pill featured"><i class="fa-brands fa-js"></i> JavaScript</span>
-                        <span class="skill-pill"><i class="fa-brands fa-java"></i> Java</span>
-                        <span class="skill-pill"><i class="fa-solid fa-database"></i> Supabase</span>
-                        <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
-                        <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
-                        <span class="skill-pill"><i class="fa-solid fa-cloud"></i> Vercel</span>
-                        <span class="skill-pill"><i class="fa-solid fa-globe"></i> Netlify</span>
-                        <span class="skill-pill"><i class="fa-palette"></i> Canva</span>
-                        <span class="skill-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Photoshop</span>
-                        <span class="skill-pill"><i class="fa-solid fa-mobile-screen-button"></i> Responsive Design</span>
-                        <span class="skill-pill"><i class="fa-solid fa-object-group"></i> UI/UX</span>
-                        <span class="skill-pill"><i class="fa-solid fa-database"></i> Firebase</span>
-                    </div>
+                <div class="skills-cloud reveal">
+                    <span class="skill-pill featured"><i class="fa-brands fa-html5"></i> HTML5</span>
+                    <span class="skill-pill featured"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                    <span class="skill-pill featured"><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span class="skill-pill"><i class="fa-brands fa-java"></i> Java</span>
+                    <span class="skill-pill"><i class="fa-solid fa-database"></i> Supabase</span>
+                    <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+                    <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+                    <span class="skill-pill"><i class="fa-solid fa-cloud"></i> Vercel</span>
+                    <span class="skill-pill"><i class="fa-solid fa-globe"></i> Netlify</span>
+                    <span class="skill-pill"><i class="fa-solid fa-palette"></i> Canva</span>
+                    <span class="skill-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Photoshop</span>
+                    <span class="skill-pill"><i class="fa-solid fa-mobile-screen-button"></i> Responsive Design</span>
+                    <span class="skill-pill"><i class="fa-solid fa-object-group"></i> UI/UX</span>
+                    <span class="skill-pill"><i class="fa-solid fa-fire"></i> Firebase</span>
                 </div>
             </div>
         </section>
-        <!-- ==================== CERTIFICATIONS ==================== -->
-<section class="certifications-section" id="certifications">
-    <div class="section-container">
 
-        <div class="section-heading">
-            <span class="section-label">05 / CERTIFICATIONS</span>
-            <h2>Professional Learning & Credentials</h2>
-            <p>
-                Certifications and professional learning that continue to
-                strengthen my technical foundation.
-            </p>
-        </div>
-
-        <div class="certifications-grid">
-
-            <!-- Certification Card -->
-            <article class="certification-card">
-
-                <div class="certification-icon">
-                    <i class="fa-solid fa-shield-halved"></i>
+        <!-- CERTIFICATIONS -->
+        <section class="certifications-section" id="certifications">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-label">Credentials</p>
+                    <h2>Professional learning & credentials.</h2>
+                    <p class="section-intro">
+                        Certifications and professional learning that continue to strengthen my technical foundation.
+                    </p>
                 </div>
 
-                <div class="certification-content">
-
-                    <span class="certification-type">
-                        Professional Certification
-                    </span>
-
-                    <h3>Introduction to Cybersecurity</h3>
-
-                    <p class="certification-issuer">
-                        Cisco Networking Academy
-                    </p>
-
-                    <p class="certification-description">
-                        Successfully completed the Introduction to
-                        Cybersecurity course through the Cisco Networking
-                        Academy program.
-                    </p>
-
-                    <div class="certification-meta">
-                        <span>
-                            <i class="fa-regular fa-calendar"></i>
-                            August 2025
-                        </span>
-
-                        <span>
-                            <i class="fa-solid fa-check"></i>
-                            Completed
-                        </span>
+                <article class="certification-card reveal">
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
                     </div>
 
-                    <a
-                        href="cybersecurity-certificate.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="certificate-link"
-                    >
-                        View Certificate
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
+                    <div class="certification-content">
+                        <span class="certification-type">Professional certification</span>
 
-                </div>
+                        <h3>Introduction to Cybersecurity</h3>
 
-            </article>
+                        <p class="certification-issuer">Cisco Networking Academy</p>
 
-        </div>
-
-    </div>
-</section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="section contact-section">
-            <div class="container">
-                <div class="contact-card reveal">
-                    <div class="contact-copy">
-                        <p class="section-label">06 / LET'S CONNECT</p>
-                        <h2>Have an idea?<br><span class="accent">Let's build it.</span></h2>
-                        <p>
-                            Whether you need a website, a digital product, a design or simply want to talk
-                            through an idea, I'd love to hear from you.
+                        <p class="certification-description">
+                            Successfully completed the Introduction to Cybersecurity course through the
+                            Cisco Networking Academy program.
                         </p>
 
-                        <div class="contact-links">
-                            <a href="https://www.linkedin.com/in/brian-muchiru-b0b057356/" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-linkedin-in"></i>
-                                <span>LinkedIn</span>
-                            </a>
-                            <a href="https://github.com/BRIAN-pixel275" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                            <a href="https://www.instagram.com/just_muchiru/" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-instagram"></i>
-                                <span>Instagram</span>
-                            </a>
+                        <div class="certification-meta">
+                            <span><i class="fa-regular fa-calendar"></i> August 2025</span>
+                            <span><i class="fa-solid fa-check"></i> Completed</span>
                         </div>
-                    </div>
 
+                        <a href="cybersecurity-certificate.pdf" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            View certificate <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT: centred heading, form beneath -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-stack">
+                <div class="contact-copy reveal">
+                    <p class="section-label">Let's connect</p>
+                    <h2>Have an idea? Let's build it.</h2>
+                    <p>
+                        Whether you need a website, a digital product, a design or simply want to talk
+                        through an idea, I'd love to hear from you.
+                    </p>
+                </div>
+
+                <div class="contact-card reveal">
                     <div class="contact-form-wrap">
                         <div data-fs-success class="form-success" style="display:none;">
                             Thanks for your message! I'll get back to you soon.
@@ -605,10 +626,25 @@
                             </div>
 
                             <button type="submit" class="btn btn-primary form-submit" data-fs-submit-btn>
-                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                                Send message <i class="fa-solid fa-paper-plane"></i>
                             </button>
                         </form>
                     </div>
+                </div>
+
+                <div class="contact-links reveal">
+                    <a href="https://www.linkedin.com/in/brian-muchiru-b0b057356/" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/BRIAN-pixel275" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.instagram.com/just_muchiru/" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -618,7 +654,7 @@
         <div class="container footer-inner">
             <a href="#home" class="brand footer-brand">
                 <img src="logo.jpg" alt="Brian Muchiru logo">
-                <span>Brian<span class="accent">.</span></span>
+                <span>Brian.</span>
             </a>
 
             <p>&copy; 2026 Brian Muchiru. Built with HTML, CSS & JavaScript.</p>
@@ -655,39 +691,9 @@
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
-            const header = document.querySelector(".site-header");
-            const menuToggle = document.querySelector(".menu-toggle");
-            const navMenu = document.querySelector(".nav-menu");
             const navLinks = document.querySelectorAll(".nav-link");
             const sections = document.querySelectorAll("main section[id]");
             const revealElements = document.querySelectorAll(".reveal, .reveal-left, .reveal-right, .reveal-scale");
-
-            // Mobile navigation
-            if (menuToggle && navMenu) {
-                menuToggle.addEventListener("click", () => {
-                    const isOpen = navMenu.classList.toggle("open");
-                    menuToggle.classList.toggle("open", isOpen);
-                    menuToggle.setAttribute("aria-expanded", isOpen);
-                    document.body.classList.toggle("menu-open", isOpen);
-                });
-
-                navLinks.forEach(link => {
-                    link.addEventListener("click", () => {
-                        navMenu.classList.remove("open");
-                        menuToggle.classList.remove("open");
-                        menuToggle.setAttribute("aria-expanded", "false");
-                        document.body.classList.remove("menu-open");
-                    });
-                });
-            }
-
-            // Header state
-            const updateHeader = () => {
-                header.classList.toggle("scrolled", window.scrollY > 20);
-            };
-
-            window.addEventListener("scroll", updateHeader, { passive: true });
-            updateHeader();
 
             // Reveal on scroll
             const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -701,7 +707,7 @@
 
             revealElements.forEach(element => revealObserver.observe(element));
 
-            // Active navigation
+            // Active dock item
             const sectionObserver = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
@@ -722,10 +728,7 @@
             const lightboxTrigger = document.querySelector(".lightbox-trigger");
 
             const openModal = () => {
-                const image = document.querySelector(".project-image-card img");
-                if (!image) return;
-
-                modalImage.src = "brand 1.jpg";
+                modalImage.src = "brand%201.jpg";
                 modalImage.alt = "Kreative Studio design";
                 modalCaption.textContent = "Kreative Studio — selected design work";
                 modal.classList.add("open");
