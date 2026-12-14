@@ -2,8 +2,6 @@
 
 > A modern, responsive personal portfolio showcasing my journey as a Software Developer, my projects, technical skills, certifications, and the solutions I build.
 
-![Portfolio Preview](./assets/portfolio-preview.png)
-
 ## 🌐 Live Portfolio
 
 **Portfolio:** https://brianportfolio-eight.vercel.app/
@@ -38,11 +36,19 @@ I'm particularly interested in:
 - HTML5
 - CSS3
 - JavaScript
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 - Responsive Web Design
 
-### Backend & Database
+### Apps & Data
 
 - Supabase
+- IndexedDB (Dexie)
+- Capacitor
+- Progressive Web Apps (PWA)
+- Local storage
 - SQL
 - REST APIs
 
@@ -64,72 +70,82 @@ I'm particularly interested in:
 
 ## 🚀 Featured Projects
 
-### 1. Elevara Legacy
+### 1. Pesa Trail
 
-A modern website created for **Elevara Legacy**, an organization focused on empowering women through knowledge, skills, confidence, and opportunities.
+A private, installable M-PESA tracker for recording transactions, organizing income by source, reviewing spending, and importing M-PESA messages on device. Transaction data stays on the device; optional six-digit PIN protection is available.
 
-**Key features:**
+- [Open live app](https://pesa-trail.vercel.app/) · [View code](https://github.com/BRIAN-pixel275/pesa-trail)
 
-- Responsive modern design
-- Programs showcase
-- Events section
-- Community section
-- Testimonials
-- Contact section
-- Responsive navigation
-- Mobile-first improvements
-
-**Technologies:**
-
-`React` `Vite` `React Router DOM` `CSS3` `Lucide React Icons` `React Icons`
+**Technologies:** `JavaScript` `Capacitor` `IndexedDB` `PWA`
 
 ---
 
-### 2. FinnanceClub
+### 2. CampusVault
 
-A financial management platform designed to help organizations manage their finances and improve transparency.
+A student-first academic resource dashboard for organizing lecture notes, revision materials, coursework, and past papers. The current version is a polished front-end prototype.
 
-The project explores practical financial management features including transaction tracking, organizational roles, reporting, and financial records.
+- [Open live app](https://campusvault.vercel.app/) · [View code](https://github.com/BRIAN-pixel275/Campusvault)
 
-**Technologies:**
-
-`JavaScript` `React` `Supabase`
+**Technologies:** `React` `TypeScript` `Vite` `Tailwind CSS`
 
 ---
 
-### 3. CreditScore Africa
+### 3. FinnanceClub
 
-An alternative credit-scoring platform concept focused on helping Kenyan SMEs become more visible to lenders through alternative financial data.
+A financial management platform for tracking transactions, organizational roles, reports, and financial records.
 
-The platform explores the use of transaction and business data to generate meaningful credit insights for lenders and businesses.
+- [Open dashboard](https://finnanceclub.vercel.app/dashboard)
 
-**Focus areas:**
-
-- Alternative credit scoring
-- SME financing
-- Financial data
-- FinTech
-- Credit risk
-
-**Technologies:**
-
-`React` `Supabase` `JavaScript`
+**Technologies:** `React` `JavaScript` `Supabase`
 
 ---
 
-### 4. Kreative Studio
+### 4. ClubVault
 
-A creative digital brand focused on designing purposeful visual experiences for individuals, organizations, and churches.
+A club finance tracker with treasurer and viewer roles, transaction management, analytics, budget tracking, reports, and an audit trail.
 
-**Focus areas:**
+- [View code](https://github.com/BRIAN-pixel275/financemanagement)
 
-- Graphic design
-- Social media designs
-- Branding
-- Digital content
-- Creative direction
+**Technologies:** `JavaScript` `Supabase` `Local storage`
 
 ---
+
+### 5. Elevara Legacy
+
+A responsive women-empowerment platform featuring programs, community work, events, and stories.
+
+- [Visit website](https://www.elevaralegacy.com/) · [View code](https://github.com/BRIAN-pixel275/elevara-legacy)
+
+**Technologies:** `React` `Vite` `React Router` `CSS`
+
+---
+
+### 6. TurboTales Imports
+
+A responsive e-commerce experience built with a focus on clear presentation and usability.
+
+- [Visit website](https://turbotalesimports.netlify.app/)
+
+**Technologies:** `HTML` `CSS` `JavaScript`
+
+---
+
+### 7. Kreative Studio
+
+Creative design work combining visual communication, branding, and digital experiences.
+
+- [View code](https://github.com/BRIAN-pixel275/kreativestudio)
+
+**Focus areas:** Branding, graphic design, social media design, and digital content.
+
+### Also built
+
+- **Chama Finance Platform** — a finance platform concept for savings groups.
+- **SmartPOS Lite** — a lightweight point-of-sale experience for retail operations.
+- **Campus Budget** — a student-focused budgeting tool.
+- **Campus Timetable & Study Planner** — a planner for classes, study sessions, and coursework.
+- **Retail POS** — a client project; the client's name is not listed.
+- **CreditScore Africa** — a concept exploring alternative credit insights for Kenyan SMEs.
 
 ## 🏆 Certifications
 
@@ -177,3 +193,4 @@ React
 Supabase
   ↓
 Full-stack & FinTech Projects
+```
